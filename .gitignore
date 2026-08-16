@@ -1,0 +1,109 @@
+# ============================================================
+# Flutter / Dart
+# ============================================================
+
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+coverage/
+
+.flutter-plugins
+.flutter-plugins-dependencies
+
+**/doc/api/
+**/Flutter/ephemeral/
+
+# Flutter generated files
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/.last_build_id
+
+macos/Flutter/ephemeral/
+macos/Flutter/Flutter-Generated.xcconfig
+macos/Flutter/flutter_export_environment.sh
+
+# Flutter/Dart generated metadata
+.metadata
+
+
+# ============================================================
+# Environment / Secrets
+# ============================================================
+
+.env
+.env.*
+*.env
+
+# Firebase local configuration
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+
+# ============================================================
+# Android
+# ============================================================
+
+android/local.properties
+
+# Android build outputs
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Signing keys / credentials
+*.keystore
+*.jks
+*.p12
+*.pem
+key.properties
+android/key.properties
+android/app/key.properties
+
+
+# ============================================================
+# IDE
+# ============================================================
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+# Uncomment if you don't want VS Code settings in Git
+#.vscode/
+
+
+# ============================================================
+# macOS / OS files
+# ============================================================
+
+.DS_Store
+
+
+# ============================================================
+# Temporary / Miscellaneous
+# ============================================================
+
+*.class
+*.log
+*.pyc
+*.swp
+.atom/
+.build/
+.buildlog/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+
+# ============================================================
+# Flutter release artifacts
+# ============================================================
+
+app.*.symbols
+app.*.map.json
